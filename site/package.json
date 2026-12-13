@@ -1,0 +1,12 @@
+{
+  "name": "spatial-sites-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A finished page. Open index.html, or npm run dev to serve it.",
+  "scripts": {
+    "dev": "npx --yes serve -l 5173 .",
+    "build": "node -e \"const{cpSync,rmSync}=require('fs');rmSync('dist',{recursive:true,force:true});cpSync('.','dist',{recursive:true,filter:s=>!s.includes('node_modules')&&!s.includes('dist')&&!/^tools([\\\\/]|$)/.test(s)})\"",
+    "preview": "npx --yes serve -l 4173 dist",
+    "check": "node -e \"process.exit(0)\""
+  }
+}

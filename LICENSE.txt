@@ -1,0 +1,112 @@
+SPATIAL SITES PERSONAL LICENCE
+Version P1.1, 10 October 2026
+
+Product:        Kit 147: Spatial Property Management
+Licence key:    SS-147-HZDR2U
+Licensee:       awan.shahzaib.0314@gmail.com
+Order:          free
+Issued:         2026-12-07T16:54:18.179Z
+Licence type:   Personal
+Licensor:       Edward Burns, trading as Spatial Sites, United Kingdom
+
+This licence comes with a free kit and is for personal use only. Commercial use
+needs the Spatial Sites kit licence, which comes with buying the kit or
+downloading it on a plan (https://spatialsites.co/licence).
+
+1. Definitions
+   "Materials" means the source code, prompt files, reference files, 3D models,
+   images and other files supplied in this kit, except the third-party files
+   described in section 4.
+   "Personal Use" means use by the Licensee as an individual, for learning, for
+   trying the kit out and for personal projects that are not commercial.
+   "Commercial Use" means any use for a business, an organisation or a client,
+   any use that earns money or promotes something that does, and any website or
+   application made for anyone other than the Licensee.
+   "Personal Site" means one website or application made from the Materials
+   for the Licensee's Personal Use.
+
+2. Licence
+   Subject to these terms, the Licensor grants the Licensee a non-exclusive,
+   non-transferable licence to use and change the Materials for Personal Use,
+   and to make and publish one Personal Site.
+   One Personal Site may be live at a time. The Licensee may keep reasonable
+   development, local, staging and backup copies of it, and may replace it with
+   a new version, but may not run a second one beside it.
+   The licence is personal to the Licensee and lasts for as long as the Licensee
+   keeps to these terms.
+
+3. What may be public
+   When the Personal Site is published, the files a visitor's browser needs to
+   show it (its built code, pictures, fonts and 3D files, as the site serves
+   them) are public as part of that site, and that is allowed. Everything else
+   stays private: the kit as downloaded, its prompt and reference files, and the
+   editable source of the Personal Site.
+
+4. Third-party files
+   Some files in the kit are made by others and come under their own licences,
+   such as fonts and open source code. THIRD-PARTY-NOTICES.txt in the kit lists
+   them with their licences. Those files are governed by their own licences, not
+   by this one, and nothing in this licence takes away a right their licences
+   give.
+
+5. Commercial use
+   This licence does not allow Commercial Use of the Materials or of anything
+   made from them. Commercial Use needs the Spatial Sites kit licence for this
+   kit. When the Licensee obtains it, by buying the kit or downloading it on a
+   plan, it replaces this licence and the licence key stays the same.
+
+6. AI tools and code repositories
+   The Licensee may upload the Materials to an AI development tool, a hosting
+   service or a code repository only for Personal Use, and only if:
+   a. the project or repository is private;
+   b. the Licensee turns on any setting the tool offers to stop uploads being
+      used to train models, and does not use a tool that trains on uploads
+      with no way to turn that off; and
+   c. the Materials are not made public, except as section 3 allows.
+   The Licensee chooses the privacy and data settings in those tools; the
+   Licensor does not control how a third-party tool handles what is uploaded to
+   it.
+
+7. What the Licensee must not do
+   a. Use the Materials, or anything made from them, for Commercial Use.
+   b. Resell, redistribute, publish or provide the Materials as a product or
+      resource in their own right.
+   c. Use the Materials to make a template, starter kit, prompt library, asset
+      library, course or other reusable product.
+   d. Publish a repository or AI project that contains the Materials.
+   e. Remove or deliberately defeat the licence key embedded in the Materials.
+   f. Claim to be the author of the original Materials.
+
+8. Ownership
+   The Licensor and its licensors keep ownership of the Materials and all
+   intellectual property rights in them. The Licensee owns its own content and
+   changes. The Materials are licensed under these terms, not sold or assigned.
+
+9. Licence key
+   This copy carries its licence key in this file, at the top of the kit's own
+   code files under site/, its prompt files and its instructions for AI tools,
+   and in the metadata of its 3D files. Third-party files are left as they are.
+   The key identifies this licence in the Licensor's records. The Licensee's
+   email address appears only in the Licensee line above.
+
+10. Breach
+   A material breach may lead to the licence being suspended or ended and, where
+   the Licensor has suffered loss, to legal action to recover that loss. Except
+   for deliberate resale, redistribution or publication, the Licensor will
+   normally give written notice and a reasonable chance to put things right
+   before ending the licence. Commercial Use is put right by obtaining the
+   Spatial Sites kit licence for this kit.
+
+11. Terms, statutory rights and liability
+   If the Licensee is a consumer, nothing in this licence affects their
+   statutory rights. Liability between the Licensor and the Licensee is as set
+   out in the Spatial Sites terms and conditions in force on the Issued date
+   above. The current terms are at https://spatialsites.co/terms with their
+   version and date, and earlier versions are available from the Licensor on
+   request. If this licence and those terms disagree about how the Materials
+   may be used, this licence applies; on everything else, the terms apply.
+
+12. Law
+   This licence is governed by the law of England and Wales.
+
+Questions: contact@spatialsites.co

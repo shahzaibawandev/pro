@@ -1,0 +1,10 @@
+<!-- Licensed under Spatial Sites key SS-147-HZDR2U. Redistribution prohibited. https://spatialsites.co/licence -->
+---
+description: Finished page kit rules
+globs: ["site/**/*.js", "site/**/*.css", "site/**/*.html"]
+alwaysApply: true
+---
+- The page is plain HTML, CSS and JavaScript in site/. No framework and no bundler; do not add one.
+- Read GUIDE.md before changing the page. Colours and fonts are custom properties at the top of the stylesheet; change them there rather than hardcoding values.
+- Every animation has a prefers-reduced-motion branch.
+- Keep images below the fold lazy loaded with width and height set.

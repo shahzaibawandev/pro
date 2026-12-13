@@ -1,0 +1,166 @@
+<!doctype html>
+<!-- Licensed under Spatial Sites key SS-147-HZDR2U. Redistribution prohibited. https://spatialsites.co/licence -->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Spatial Property Management | Short-let management for landlords</title>
+<meta name="description" content="Short-let management for landlords: staging, listing, pricing, guests, cleans and a clear monthly report. Get a free income report for your property.">
+<meta name="theme-color" content="#14291f">
+<meta property="og:title" content="Spatial Property Management | Short-let management">
+<meta property="og:description" content="Walk through one flat, from a tired long let to a short let run for you. Then find out what yours could earn.">
+<meta property="og:image" content="poster.webp">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/instrument-serif-latin-400-normal.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="assets/fonts/instrument-sans-latin-wght-normal.woff2" crossorigin>
+<link rel="preload" as="image" href="assets/img/door/closed.webp" media="(min-aspect-ratio: 4/5)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/img/door-tall/closed.webp" media="(max-aspect-ratio: 4/5)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/img/key.webp" fetchpriority="high">
+<link rel="modulepreload" href="assets/app.js">
+<link rel="modulepreload" href="assets/data.js">
+<link rel="modulepreload" href="assets/art.js">
+<link rel="modulepreload" href="assets/room-gl.js">
+<link rel="stylesheet" href="assets/style.css">
+<script>
+// The film holds the page still until its last scene, from the first paint, so a scroll that arrives before the page's
+// script cannot carry the page past it. assets/app.js takes over, and lets go if it never arrives.
+(function () {
+  var d = document.documentElement;
+  d.classList.add("js");
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  if (!location.hash || location.hash === "#top") {
+    d.classList.add("film-lock");
+    setTimeout(function () { if (!window.__film) d.classList.remove("film-lock"); }, 8000);
+  }
+})();
+</script>
+</head>
+<body>
+<a class="skip" href="#how" data-skip>Skip the film</a>
+
+<header class="bar" data-bar>
+  <a class="brand" href="#top" data-go="0" aria-label="Spatial Property Management, back to the start">
+    <svg class="brand-mark" viewBox="0 0 64 80" aria-hidden="true"><path data-mark-path fill="currentColor" d=""/></svg>
+    <span class="brand-words"><span class="brand-name" data-brand-name>SPATIAL</span><span class="brand-line" data-brand-line>Property Management</span></span>
+  </a>
+  <nav class="nav" aria-label="Sections" data-nav></nav>
+  <a class="bar-cta" href="#offer" data-go="7"><span data-copy="report">Free income report</span></a>
+</header>
+
+<main id="top">
+  <h1 class="sr">Spatial Property Management: short-let management for landlords</h1>
+  <section class="film" data-film aria-label="One flat, from a long let to a short let run for you">
+    <div class="stage" data-stage>
+      <picture class="still" data-still>
+        <source srcset="assets/img/door-tall/closed.webp" media="(max-aspect-ratio: 4/5)">
+        <img src="assets/img/door/closed.webp" alt="The front door of a Georgian townhouse at dusk" fetchpriority="high" decoding="async">
+      </picture>
+      <canvas class="gl" data-gl aria-hidden="true"></canvas>
+      <div class="scrim" data-scrim aria-hidden="true"></div>
+      <img class="key" data-key src="assets/img/key.webp" alt="" aria-hidden="true" draggable="false">
+      <div class="pins" data-pins></div>
+      <div class="finder" data-finder aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <div class="flash" data-flash aria-hidden="true"></div>
+    </div>
+
+    <div class="copy" data-copy-panel>
+      <p class="kicker" data-c-kicker></p>
+      <h2 class="title" data-c-title></h2>
+      <p class="line" data-c-line></p>
+      <div class="actions" data-c-actions></div>
+    </div>
+
+    <div class="ui ui-listing" data-ui="staged">
+      <div class="phone">
+        <div class="phone-photo" data-listing-photo></div>
+        <div class="phone-body">
+          <p class="phone-name" data-listing-name></p>
+          <p class="phone-meta" data-listing-meta></p>
+          <div class="phone-tags" data-listing-tags></div>
+          <p class="phone-note" data-listing-note>Click the room to take the photo</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="ui ui-pricing" data-ui="pricing">
+      <div class="rate"><span class="rate-month" data-rate-month></span><span class="rate-figure" data-rate-figure></span><span class="rate-label" data-rate-label></span><span class="rate-example" data-rate-example></span></div>
+      <div class="months" data-months role="slider" tabindex="0" aria-label="Month of the year" aria-valuemin="1" aria-valuemax="12"><div class="months-track" data-months-track></div><span class="months-handle" data-months-handle></span></div>
+    </div>
+
+    <div class="ui ui-chat" data-ui="guests"><div class="chat" data-chat aria-live="polite"></div></div>
+
+    <div class="ui ui-clean" data-ui="turnover">
+      <div class="ring"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="28"/><circle class="ring-fill" data-ring cx="32" cy="32" r="28"/></svg><span class="ring-tick" data-ring-tick aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></div>
+      <p class="clean-state" data-clean-state aria-live="polite"></p>
+      <button class="btn btn-ghost" type="button" data-do-it></button>
+    </div>
+
+    <div class="ui ui-report" data-ui="report"><div class="statement" data-statement></div></div>
+
+    <div class="ui ui-offer" data-ui="offer" id="offer">
+      <form class="quiz" data-quiz novalidate>
+        <div class="quiz-progress" data-quiz-progress aria-hidden="true"></div>
+        <div class="quiz-step" data-quiz-step></div>
+        <p class="quiz-note" data-quiz-note aria-live="polite"></p>
+      </form>
+    </div>
+
+    <nav class="dots" data-dots aria-label="Scenes"></nav>
+    <div class="hint" data-hint aria-hidden="true"><span data-copy="hint">Scroll or swipe</span><i></i></div>
+  </section>
+
+  <section class="sec how" id="how" aria-labelledby="how-title">
+    <h2 class="sec-title" id="how-title" data-copy="howTitle"></h2>
+    <ol class="steps" data-steps></ol>
+  </section>
+
+  <section class="sec services" id="services" aria-labelledby="services-title">
+    <div class="services-in">
+      <div class="services-pic"><img src="assets/img/life/linen.webp" srcset="assets/img/life/linen-s.webp 760w, assets/img/life/linen.webp 1400w" sizes="(max-width: 800px) 100vw, 45vw" alt="Freshly folded towels and linen on a made bed" loading="lazy" decoding="async"></div>
+      <div>
+        <h2 class="sec-title" id="services-title" data-copy="servicesTitle"></h2>
+        <ul class="service-list" data-services></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec fit" aria-labelledby="fit-title">
+    <h2 class="sec-title" id="fit-title" data-copy="fitTitle"></h2>
+    <div class="fit-cols">
+      <div><h3 data-copy="fitGood"></h3><ul data-fit-good></ul></div>
+      <div><h3 data-copy="fitAgreed"></h3><ul data-fit-agreed></ul></div>
+    </div>
+  </section>
+
+  <section class="sec reviews" aria-labelledby="reviews-title">
+    <h2 class="sec-title" id="reviews-title" data-reviews-title></h2>
+    <div class="review-slots" data-reviews></div>
+  </section>
+
+  <section class="sec faq" id="faq" aria-labelledby="faq-title">
+    <h2 class="sec-title" id="faq-title" data-copy="faqTitle"></h2>
+    <div class="faq-list" data-faq></div>
+  </section>
+
+  <section class="cta-band">
+    <img class="cta-pic" src="assets/img/life/kitchen.webp" srcset="assets/img/life/kitchen-s.webp 760w, assets/img/life/kitchen.webp 1400w" sizes="100vw" alt="" loading="lazy" decoding="async">
+    <div class="cta-in">
+      <h2 class="cta-title" data-copy="ctaTitle"></h2>
+      <div class="cta-actions">
+        <a class="btn btn-gold" href="#offer" data-go="7" data-copy="ctaButton"></a>
+        <a class="btn btn-ghost" data-phone hidden></a>
+        <a class="btn btn-ghost" data-whatsapp hidden></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <a class="foot-brand" href="#top" data-go="0"><svg viewBox="0 0 64 80" aria-hidden="true"><path data-mark-path fill="currentColor" d=""/></svg><span>SPATIAL</span></a>
+  <p class="foot-line" data-brand-full></p>
+  <p class="foot-small" data-copy="smallPrint"></p>
+</footer>
+
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>

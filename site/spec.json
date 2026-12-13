@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "kit": {
+    "number": 147,
+    "slug": "spatial-property",
+    "title": "Spatial Property Management",
+    "niche": "property",
+    "tags": [
+      "layers-2d",
+      "path-spline",
+      "pointer-parallax"
+    ],
+    "intent": "A short-let manager's site that walks landlords through one flat, a swipe a scene, to a free income report",
+    "kicker": "A site for a short-let manager that wins landlords: one flat, played as a film of eight scenes, one swipe each. The key turns and the door opens onto the flat as a tired long let, with points that name what wears landlords down; a wipe of light stages it and a click takes the listing photo; the view behind the window turns through the seasons as the nightly rate follows; guests' messages come in at night; the visitor wipes the room clean after a stay; the monthly statement adds itself up; and the door opens on a free income report in three questions",
+    "descriptor": "Short-let manager · one flat from its front door to a free income report, a swipe a scene",
+    "customisation": {
+      "level": "brandable",
+      "easy_to_change": [
+        "The business's name, every scene's kicker, headline and line, the services, the questions and the small print, all in assets/data.js",
+        "The listing card, the guests' messages, the example nightly rate for each month and the example monthly statement",
+        "The free income report's questions and answers, and where its form sends",
+        "The mark, one path in assets/data.js that the bar, the footer and the favicon draw",
+        "The colours and type, in assets/style.css"
+      ],
+      "requires_new_media": [
+        "Your own property: a front door closed and open, and one room let, staged, at night and after a stay, from one camera, made with tools/PROMPT-PACK.md",
+        "A flat key of the room's window and a depth map, from the same pack",
+        "Then tools/prepare.mjs to line the room's states up, cut the window and find where the door opens"
+      ],
+      "note": "Each scene moves between photographs of one room taken from one camera, so the states line up and the window can show any season. Spatial Property Management is invented, and every figure on the page is labelled as an example until you set EXAMPLE to false."
+    },
+    "coming_soon": false,
+    "category": "places",
+    "business_name": "Spatial Property Management",
+    "wordmark_color": "#14291f",
+    "card_aspect": "16/9"
+  },
+  "subject": {
+    "description": "building for property",
+    "concept_image": "input/concept.png",
+    "concept_source": "placeholder",
+    "mesh_source": "build-by-code",
+    "size_m": 14,
+    "brand_safe": true,
+    "placement": "center-mid",
+    "scale": 1,
+    "rotation_deg": [
+      0,
+      35,
+      0
+    ]
+  },
+  "engine": {
+    "primary": "custom",
+    "catalog": "layers-2d",
+    "fallback_mobile": "poster-parallax"
+  },
+  "camera": {
+    "hero": {
+      "preset": "crane-down",
+      "params": {
+        "from_y": 4,
+        "to_y": 0.8,
+        "position": [
+          14.63,
+          4.2,
+          26.599999999999998
+        ],
+        "target": [
+          0,
+          2.24,
+          0
+        ],
+        "fov": 32
+      }
+    },
+    "scroll": {
+      "preset": "path-spline",
+      "params": {
+        "pin_vh": 250
+      }
+    },
+    "path": "reference/camera-path.json"
+  },
+  "interactions": [
+    {
+      "type": "pointer-parallax",
+      "target": "camera",
+      "range_px": 6,
+      "mobile": "scroll-parallax",
+      "reduced": "none"
+    },
+    {
+      "type": "magnetic-cta",
+      "target": "#cta-primary",
+      "range_px": 8,
+      "mobile": "none",
+      "reduced": "none"
+    }
+  ],
+  "scroll_bindings": [
+    {
+      "type": "section-reveal",
+      "section": "*"
+    },
+    {
+      "type": "progress-hud",
+      "section": "*"
+    }
+  ],
+  "lighting": {
+    "preset": "daylight-soft",
+    "post": [
+      "vignette"
+    ]
+  },
+  "tokens": "reference/tokens.json",
+  "layout": "reference/layout.png",
+  "sections": [
+    {
+      "id": "page",
+      "type": "text",
+      "headline": "Spatial Property Management",
+      "subline": "A short-let manager's site that walks landlords through one flat, a swipe a scene, to a free income report"
+    }
+  ],
+  "copy_status": "real",
+  "assets": {
+    "model": null,
+    "poster": "assets/poster.webp",
+    "env": null,
+    "depth": "reference/depth.webp",
+    "layers": [],
+    "frames": [],
+    "blend": null
+  },
+  "scene": {
+    "brief": "reference/scene-brief.json",
+    "swap_materials": [
+      "paint",
+      "trim"
+    ],
+    "explode_parts": []
+  },
+  "budget": {
+    "glb_max_mb": 2,
+    "tri_max": 60000,
+    "draw_calls_max": 100,
+    "js_max_kb": 350,
+    "lcp_max_s": 1.8,
+    "decoder": "draco"
+  },
+  "tools": [
+    "chatgpt-sites",
+    "claude-code",
+    "cursor",
+    "lovable",
+    "replit"
+  ],
+  "license": {
+    "type": "single-end-product",
+    "commercial": true
+  }
+}
