@@ -1,4 +1,4 @@
-<!-- Licensed under Spatial Sites key SS-147-HZDR2U. Redistribution prohibited. https://spatialsites.co/licence -->
+
 # Replit
 
 Create a new Repl from the site/ folder (upload the whole kit so the Agent can read GUIDE.md). Use the Node template. Then send the Agent this message:
